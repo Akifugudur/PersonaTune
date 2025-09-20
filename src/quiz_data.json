@@ -1,0 +1,114 @@
+[
+  {
+    "id": "q1",
+    "text": "Which movie character archetype do you relate to most?",
+    "options": [
+      {"label": "The Curious Explorer", "deltas": {"openness": 0.35}},
+      {"label": "The Planner/Strategist", "deltas": {"conscientiousness": 0.35}},
+      {"label": "The Charismatic Leader", "deltas": {"extraversion": 0.35}},
+      {"label": "The Empathic Healer", "deltas": {"agreeableness": 0.35}},
+      {"label": "The Intense Anti-Hero", "deltas": {"neuroticism": 0.35}}
+    ]
+  },
+  {
+    "id": "q2",
+    "text": "At a party, you are most likely to…",
+    "options": [
+      {"label": "Meet everyone and start conversations", "deltas": {"extraversion": 0.3}},
+      {"label": "Stick with a close group", "deltas": {"agreeableness": 0.2, "extraversion": 0.1}},
+      {"label": "Observe quietly from the side", "deltas": {"extraversion": -0.25}},
+      {"label": "Help organize and keep things on track", "deltas": {"conscientiousness": 0.25}}
+    ]
+  },
+  {
+    "id": "q3",
+    "text": "Pick the lyric that resonates most:",
+    "options": [
+      {"label": "“I did it my way.”", "deltas": {"conscientiousness": 0.2, "extraversion": 0.1}},
+      {"label": "“We’re all just stories in the end.”", "deltas": {"openness": 0.3}},
+      {"label": "“Don’t worry, be happy.”", "deltas": {"agreeableness": 0.25, "neuroticism": -0.2}},
+      {"label": "“Hello darkness, my old friend.”", "deltas": {"neuroticism": 0.3}}
+    ]
+  },
+  {
+    "id": "q4",
+    "text": "Weekend preference:",
+    "options": [
+      {"label": "Explore a museum or indie cinema", "deltas": {"openness": 0.3}},
+      {"label": "Plan & complete a to-do list", "deltas": {"conscientiousness": 0.3}},
+      {"label": "Go to a big concert/party", "deltas": {"extraversion": 0.3}},
+      {"label": "Cook for friends/family", "deltas": {"agreeableness": 0.25}}
+    ]
+  },
+  {
+    "id": "q5",
+    "text": "Decision style:",
+    "options": [
+      {"label": "Data-driven and structured", "deltas": {"conscientiousness": 0.3}},
+      {"label": "Intuitive and experimental", "deltas": {"openness": 0.25}},
+      {"label": "Consensus-oriented", "deltas": {"agreeableness": 0.25}},
+      {"label": "Depends on the mood", "deltas": {"neuroticism": 0.2}}
+    ]
+  },
+  {
+    "id": "q6",
+    "text": "Conflict response:",
+    "options": [
+      {"label": "Address it directly with calm logic", "deltas": {"conscientiousness": 0.2}},
+      {"label": "Find a compromise", "deltas": {"agreeableness": 0.3}},
+      {"label": "Avoid it if possible", "deltas": {"neuroticism": 0.25}},
+      {"label": "Talk it out with everyone present", "deltas": {"extraversion": 0.25}}
+    ]
+  },
+  {
+    "id": "q7",
+    "text": "Preferred movie mood:",
+    "options": [
+      {"label": "Thought-provoking & artistic", "deltas": {"openness": 0.3}},
+      {"label": "Uplifting & feel-good", "deltas": {"agreeableness": 0.25}},
+      {"label": "High-energy & loud", "deltas": {"extraversion": 0.25}},
+      {"label": "Dark & psychological", "deltas": {"neuroticism": 0.3}}
+    ]
+  },
+  {
+    "id": "q8",
+    "text": "Music you put on while working:",
+    "options": [
+      {"label": "Classical/ambient to focus", "deltas": {"conscientiousness": 0.25}},
+      {"label": "Jazz/indie to explore ideas", "deltas": {"openness": 0.25}},
+      {"label": "No music; silence works best", "deltas": {"neuroticism": -0.15, "conscientiousness": 0.1}},
+      {"label": "Anything upbeat to keep energy high", "deltas": {"extraversion": 0.25}}
+    ]
+  },
+  {
+    "id": "q9",
+    "text": "Communication style:",
+    "options": [
+      {"label": "Direct & efficient", "deltas": {"conscientiousness": 0.2}},
+      {"label": "Warm & supportive", "deltas": {"agreeableness": 0.3}},
+      {"label": "Expressive & animated", "deltas": {"extraversion": 0.25}},
+      {"label": "Reflective & layered", "deltas": {"openness": 0.25}}
+    ]
+  },
+  {
+    "id": "q10",
+    "text": "Risk-taking:",
+    "options": [
+      {"label": "Calculated risks only", "deltas": {"conscientiousness": 0.25}},
+      {"label": "Try new things often", "deltas": {"openness": 0.3}},
+      {"label": "Depends who’s with me", "deltas": {"agreeableness": 0.15, "extraversion": 0.15}},
+      {"label": "Prefer safety and comfort", "deltas": {"neuroticism": 0.25}}
+    ]
+  },
+  {
+    "id": "q11",
+    "text": "Movie ending preference:",
+    "options": [
+      {"label": "Ambiguous/open-ended", "deltas": {"openness": 0.3}},
+      {"label": "Neat resolution", "deltas": {"conscientiousness": 0.25}},
+      {"label": "Triumphant & loud", "deltas": {"extraversion": 0.25}},
+      {"label": "Heart-warming closure", "deltas": {"agreeableness": 0.25}}
+    ]
+  }
+
+]

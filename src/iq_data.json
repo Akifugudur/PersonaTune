@@ -1,0 +1,34 @@
+[
+    
+{
+    "id": "iq1",
+    "text": "A hammer and a nail cost $1.10 in total. The hammer costs $1.00 more than the nail. How much is the nail?",
+    "options": ["$0.05", "$0.10", "$0.01", "$0.50"],
+    "answer_index": 0
+  },
+  {
+    "id": "iq2",
+    "text": "Lily pads double every day. If the pond is full on day 48, on which day was it half full?",
+    "options": ["46", "47", "48", "49"],
+    "answer_index": 1
+  },
+  {
+    "id": "iq3",
+    "text": "A girl has as many sisters as brothers; but each brother has only half as many brothers as sisters. How many girls are there?",
+    "options": ["1", "2", "3", "4"],
+    "answer_index": 2
+  },
+  {
+    "id": "iq4",
+    "text": "Counting down from 100 by sevens, which number will you NOT land on?",
+    "options": ["65", "58", "44", "29"],
+    "answer_index": 3
+  },
+  {
+    "id": "iq5",
+    "text": "A farm has 12 cows, 6 chickens, 3 dogs. Total number of legs?",
+    "options": ["48", "50", "54", "60"],
+    "answer_index": 0
+  }
+
+  ]

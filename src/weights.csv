@@ -1,0 +1,14 @@
+﻿category,tag,openness,conscientiousness,extraversion,agreeableness,neuroticism
+music,jazz,0.9,0.4,0.4,0.6,0.4
+music,classical,0.85,0.6,0.3,0.6,0.3
+music,indie,0.8,0.4,0.5,0.5,0.5
+music,rock,0.6,0.5,0.6,0.4,0.5
+music,pop,0.5,0.5,0.8,0.6,0.4
+music,edm,0.6,0.4,0.85,0.4,0.5
+movie,drama,0.7,0.6,0.4,0.6,0.6
+movie,comedy,0.6,0.4,0.8,0.7,0.4
+movie,action,0.5,0.5,0.8,0.4,0.5
+movie,thriller,0.6,0.5,0.5,0.4,0.7
+movie,romance,0.6,0.6,0.5,0.8,0.5
+movie,scifi,0.85,0.5,0.5,0.5,0.4
+movie,animation,0.6,0.5,0.6,0.8,0.4
